@@ -1,0 +1,162 @@
+[
+  {
+    "id": "expA_dm",
+    "group": "A: Organization",
+    "label": "Direct-Mapped",
+    "trace_id": 2,
+    "cache_org": 0,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expA_2way",
+    "group": "A: Organization",
+    "label": "2-Way Set-Assoc",
+    "trace_id": 2,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expA_fa",
+    "group": "A: Organization",
+    "label": "Fully Assoc",
+    "trace_id": 2,
+    "cache_org": 2,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expB_fifo",
+    "group": "B: Replacement",
+    "label": "FIFO",
+    "trace_id": 3,
+    "cache_org": 1,
+    "repl_policy": 0,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expB_lru",
+    "group": "B: Replacement",
+    "label": "LRU",
+    "trace_id": 3,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expC_tlb_off",
+    "group": "C: TLB Impact",
+    "label": "TLB Disabled (Rep)",
+    "trace_id": 1,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 0,
+    "cache_lines": 8
+  },
+  {
+    "id": "expC_tlb_on",
+    "group": "C: TLB Impact",
+    "label": "TLB Enabled (Rep)",
+    "trace_id": 1,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expC_vm_tlb_off",
+    "group": "C: TLB Impact",
+    "label": "TLB Disabled (VM)",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 0,
+    "cache_lines": 8
+  },
+  {
+    "id": "expC_vm_tlb_on",
+    "group": "C: TLB Impact",
+    "label": "TLB Enabled (VM)",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expD_sequential",
+    "group": "D: Locality",
+    "label": "Sequential",
+    "trace_id": 0,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expD_repeated",
+    "group": "D: Locality",
+    "label": "Repeated",
+    "trace_id": 1,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expD_conflict",
+    "group": "D: Locality",
+    "label": "Conflict",
+    "trace_id": 2,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expD_random",
+    "group": "D: Locality",
+    "label": "Random-like",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expE_4lines",
+    "group": "E: Capacity",
+    "label": "4 Lines (64B)",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 4
+  },
+  {
+    "id": "expE_8lines",
+    "group": "E: Capacity",
+    "label": "8 Lines (128B)",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 8
+  },
+  {
+    "id": "expE_16lines",
+    "group": "E: Capacity",
+    "label": "16 Lines (256B)",
+    "trace_id": 4,
+    "cache_org": 1,
+    "repl_policy": 1,
+    "tlb_enabled": 1,
+    "cache_lines": 16
+  }
+]
